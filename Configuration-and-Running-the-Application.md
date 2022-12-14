@@ -19,6 +19,13 @@ DB_PASSWORD = <YOUR_MYSQL_PASSWORD>
 PORT = <YOUR_DESIRED_PORT>
 ```
 
+### Syncing Database
+- Run the following script to sync your database with migrations
+```
+npx sequelize-cli db:migrate
+```
+
+
 ### Running the Application
 
 Running the application in development mode
