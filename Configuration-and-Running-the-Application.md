@@ -24,7 +24,10 @@ PORT = <YOUR_DESIRED_PORT>
 ```
 npx sequelize-cli db:migrate
 ```
-
+- Run the following script to seed your database 
+```
+npx sequelize db:seed --seed <my_seeder_file>.js
+```
 
 ### Running the Application
 
