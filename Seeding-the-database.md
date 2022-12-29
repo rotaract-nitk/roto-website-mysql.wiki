@@ -1,1 +1,0 @@
-use the command sequelize `npx db:seed --seed <seedfile>.js`
